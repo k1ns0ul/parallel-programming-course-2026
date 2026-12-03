@@ -85,7 +85,7 @@ def speedup_plots(speed):
         style(ax)
         ax.legend(loc="upper left")
         fig.tight_layout()
-        fig.savefig(os.path.join(OUT, f"speedup-{query}.png"), dpi=150)
+        fig.savefig(os.path.join(OUT, f"stage1-speedup-{query.lower()}.png"), dpi=150)
         plt.close(fig)
 
 
@@ -117,7 +117,7 @@ def param_plot(param):
         ax.legend(loc="upper left")
     fig.suptitle("Время от размера задачи: медиана и разброс min–max", color=INK)
     fig.tight_layout()
-    fig.savefig(os.path.join(OUT, "threshold.png"), dpi=150)
+    fig.savefig(os.path.join(OUT, "stage1-threshold.png"), dpi=150)
     plt.close(fig)
 
 
@@ -163,7 +163,7 @@ def work_plot(speed, query):
     axes[0].set_ylabel("Время работы потока, мс")
     fig.suptitle(f"{query}: работа каждого потока, 10 потоков", color=INK)
     fig.tight_layout()
-    fig.savefig(os.path.join(OUT, f"work-{query}.png"), dpi=150)
+    fig.savefig(os.path.join(OUT, f"stage1-work-{query.lower()}.png"), dpi=150)
     plt.close(fig)
 
 
