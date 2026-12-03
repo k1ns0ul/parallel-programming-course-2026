@@ -1,0 +1,1 @@
+offer  Q6 BEC LHR 0 count=537313269 median 2565 ms (min 2536, max 3038)

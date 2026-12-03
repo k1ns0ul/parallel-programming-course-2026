@@ -1,0 +1,11 @@
+impl,threads,param,query,thread,first_start,first_end,routes,start_us,busy_us
+pool,10,0,Q6,pool-1-thread-1,32,40,42469112,129,289736
+pool,10,0,Q6,pool-1-thread-10,56,64,63038304,174,433494
+pool,10,0,Q6,pool-1-thread-2,16,24,46855984,59,370028
+pool,10,0,Q6,pool-1-thread-3,40,48,66609079,142,435802
+pool,10,0,Q6,pool-1-thread-4,48,56,57992023,157,421963
+pool,10,0,Q6,pool-1-thread-5,64,72,57170995,189,388200
+pool,10,0,Q6,pool-1-thread-6,72,78,41626603,200,305924
+pool,10,0,Q6,pool-1-thread-7,0,8,66310892,30,466875
+pool,10,0,Q6,pool-1-thread-8,8,16,34299087,44,230460
+pool,10,0,Q6,pool-1-thread-9,24,32,60941190,66,396467

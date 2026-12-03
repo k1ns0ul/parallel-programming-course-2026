@@ -1,0 +1,1 @@
+offer  Q1 DYX CDG 1 count=225302318 median 937 ms (min 935, max 1154)

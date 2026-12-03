@@ -1,0 +1,11 @@
+impl,threads,param,query,phase,run,us
+seq,1,0,Q1,measure,1,995850
+seq,1,0,Q1,measure,2,937161
+seq,1,0,Q1,measure,3,876842
+seq,1,0,Q1,measure,4,883671
+seq,1,0,Q1,measure,5,890401
+seq,1,0,Q1,measure,6,885226
+seq,1,0,Q1,measure,7,880820
+seq,1,0,Q1,measure,8,888047
+seq,1,0,Q1,measure,9,891538
+seq,1,0,Q1,measure,10,888432
