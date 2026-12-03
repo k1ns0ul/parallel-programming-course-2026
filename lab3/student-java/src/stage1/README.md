@@ -60,7 +60,7 @@ java -cp out stage1.Main ../data fj 10 1        > fj.txt       потоков, �
 | `SeqBench` | варианты последовательного перебора: с порогом цены, без него, с `if` в цикле вместо `nextFlightTo` |
 | `FirstFlights` | сколько маршрутов и просмотренных рейсов приходится на каждый первый рейс запроса |
 
-Полная серия замеров запускается скриптом `lab3/stage1-results/run_series.py` (запуск из этой папки: `python3 -I run_series.py`), результаты он кладёт в `lab3/stage1-results/raw/`.
+Полная серия замеров запускается скриптом `lab3/results/run_series.py` (запуск из этой папки: `python3 -I run_series.py`), результаты он кладёт в `lab3/results/raw/`.
 
 ### `check` и `explore`
 
